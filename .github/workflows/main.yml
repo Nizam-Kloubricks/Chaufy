@@ -1,0 +1,7 @@
+unzip chaufy_flutter.zip
+cd chaufy
+git init
+git add .
+git commit -m "Initial Chaufy app"
+git remote add origin https://github.com/Nizam_Kloudbricks/chaufy.git
+git push -u origin main
